@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gulagula Wax Bintaro | Traditional Waxing & Threading</title>
+    <meta name="description" content="Layanan waxing dan eyebrow threading profesional di Bintaro Sektor 9. Rasakan kulit mulus dan rapi dengan perawatan higienis sejak 2009.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#FDF8F2', // Warm beige background
+                            DEFAULT: '#8C5A32', // Gold/Brown accent
+                            dark: '#4A3525', // Dark brown text
+                            accent: '#E8D3C3',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for specific details not easily handled by pure utility classes */
+        .menu-dots {
+            flex-grow: 1;
+            border-bottom: 2px dotted #E8D3C3;
+            margin: 0 10px;
+            position: relative;
+            top: -6px;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-brand-light text-brand-dark font-sans antialiased selection:bg-brand selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-1 sm:gap-2">
+                        <!-- Logo Text Replica -->
+                        <span class="font-serif font-bold text-xl sm:text-3xl text-brand uppercase tracking-wider">GULAGULA</span>
+                        <span class="font-serif italic text-base sm:text-xl text-brand mt-1">wax bintaro</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="text-brand-dark hover:text-brand font-medium transition duration-150">Beranda</a>
+                    <a href="#layanan" class="text-brand-dark hover:text-brand font-medium transition duration-150">Layanan & Harga</a>
+                    <a href="#lokasi" class="text-brand-dark hover:text-brand font-medium transition duration-150">Lokasi</a>
+                    <a href="https://wa.me/628158816106?text=Halo,%20saya%20dari%20Website,%20ingin%20tanya%20dan%20reservasi%20" target="_blank" class="bg-brand text-white px-6 py-2.5 rounded-full font-medium hover:bg-brand-dark transition duration-300 shadow-md">Booking</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="flex items-center md:hidden">
+                    <a href="https://wa.me/628158816106?text=Halo,%20saya%20dari%20Website,%20ingin%20tanya%20dan%20reservasi%20" target="_blank" class="bg-brand text-white px-4 py-2 rounded-full text-sm font-medium">Booking</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative bg-brand-light overflow-hidden">
+        <!-- Abstract decorative background shape -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-accent opacity-20 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 rounded-full bg-brand-accent opacity-30 blur-2xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-24 relative z-10 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-left">
+                <p class="text-brand font-semibold tracking-widest uppercase mb-3 text-sm flex items-center gap-2">
+                    <span class="w-8 h-[1px] bg-brand inline-block"></span> Since 2009
+                </p>
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl text-brand-dark font-bold leading-tight mb-6">
+                    Perawatan <span class="text-brand italic">Waxing & Threading</span> Tradisional
+                </h1>
+                <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                    Cantik Alami, Percaya Diri Sepanjang Hari. Rasakan kulit halus dan bebas bulu dengan layanan terbaik kami menggunakan bahan berkualitas dan teknik tradisional yang terpercaya.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/628158816106?text=Halo,%20saya%20dari%20Website,%20ingin%20tanya%20dan%20reservasi%20" target="_blank" class="px-8 py-4 bg-brand text-white rounded-full font-semibold text-lg shadow-lg hover:bg-brand-dark transition duration-300 transform hover:-translate-y-1 text-center">
+                        Booking Sekarang
+                    </a>
+                    <a href="https://maps.app.goo.gl/uCJGQySDQu9AtG4LA" target="_blank" class="px-8 py-4 bg-transparent border-2 border-brand text-brand rounded-full font-semibold text-lg hover:bg-brand hover:text-white transition duration-300 transform hover:-translate-y-1 text-center flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                        Menuju Lokasi
+                    </a>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 relative mt-10 md:mt-0">
+                <!-- Decorative Frame behind image -->
+                <div class="absolute inset-0 bg-brand-accent/30 rounded-[3rem] transform translate-x-4 translate-y-4"></div>
+                <!-- Main Image -->
+                <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=1000" alt="Wanita dengan kulit halus dan mulus" class="relative z-10 w-full h-[500px] object-cover rounded-[3rem] shadow-xl border-4 border-white">
+                
+                <!-- Floating Badge (Dipindah ke bawah) -->
+                <div class="absolute -left-4 sm:-left-8 bottom-8 sm:bottom-12 bg-white p-4 rounded-2xl shadow-lg z-20 flex items-center gap-3">
+                    <div class="bg-brand-light p-2 rounded-full text-brand">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="font-bold text-brand-dark leading-tight">15+ Tahun</p>
+                        <p class="text-xs text-gray-500">Pengalaman</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kenapa Pilih Kami Section -->
+    <section class="py-16 bg-white border-b border-brand-accent/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl font-bold text-brand-dark mb-2">Keunggulan Kami</h2>
+                <div class="w-16 h-1 bg-brand mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-brand-light rounded-full mx-auto flex items-center justify-center text-brand mb-4 group-hover:bg-brand group-hover:text-white transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+                    </div>
+                    <h3 class="font-bold text-brand-dark mb-1">Terapis Ahli</h3>
+                    <p class="text-sm text-gray-500">Profesional & Berpengalaman</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-brand-light rounded-full mx-auto flex items-center justify-center text-brand mb-4 group-hover:bg-brand group-hover:text-white transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" /></svg>
+                    </div>
+                    <h3 class="font-bold text-brand-dark mb-1">Bahan Berkualitas</h3>
+                    <p class="text-sm text-gray-500">Higienis & Aman untuk kulit</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-brand-light rounded-full mx-auto flex items-center justify-center text-brand mb-4 group-hover:bg-brand group-hover:text-white transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>
+                    </div>
+                    <h3 class="font-bold text-brand-dark mb-1">Ruang Nyaman</h3>
+                    <p class="text-sm text-gray-500">Tempat bersih & menenangkan</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-brand-light rounded-full mx-auto flex items-center justify-center text-brand mb-4 group-hover:bg-brand group-hover:text-white transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5" /></svg>
+                    </div>
+                    <h3 class="font-bold text-brand-dark mb-1">Hasil Maksimal</h3>
+                    <p class="text-sm text-gray-500">Kulit mulus & rapi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Populer Section -->
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-dark mb-4">Layanan Favorit</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Perawatan yang paling sering dipilih oleh pelanggan setia kami.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=600" alt="Brazillian Wax" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif font-bold text-xl text-brand-dark mb-2">Brazillian Wax</h4>
+                        <div class="flex justify-between items-end mt-4 pt-4 border-t border-gray-100">
+                            <span class="text-xs text-gray-500 uppercase tracking-wider">Waxing</span>
+                            <span class="font-bold text-brand text-lg">Rp 75.000</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=600" alt="Underarm Wax" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif font-bold text-xl text-brand-dark mb-2">Underarm Wax</h4>
+                        <div class="flex justify-between items-end mt-4 pt-4 border-t border-gray-100">
+                            <span class="text-xs text-gray-500 uppercase tracking-wider">Waxing</span>
+                            <span class="font-bold text-brand text-lg">Rp 40.000</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&q=80&w=600" alt="Eyebrow Threading" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif font-bold text-xl text-brand-dark mb-2">Eyebrow Threading</h4>
+                        <div class="flex justify-between items-end mt-4 pt-4 border-t border-gray-100">
+                            <span class="text-xs text-gray-500 uppercase tracking-wider">Threading</span>
+                            <span class="font-bold text-brand text-lg">Rp 50.000</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=600" alt="Full Leg Wax" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-serif font-bold text-xl text-brand-dark mb-2">Full Leg Wax</h4>
+                        <div class="flex justify-between items-end mt-4 pt-4 border-t border-gray-100">
+                            <span class="text-xs text-gray-500 uppercase tracking-wider">Waxing</span>
+                            <span class="font-bold text-brand text-lg">Rp 70.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <a href="#layanan" class="inline-block px-8 py-3 bg-white border-2 border-brand text-brand rounded-full font-medium hover:bg-brand hover:text-white transition duration-300">
+                    Lihat Semua Menu & Harga
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Pricing Section -->
+    <section id="layanan" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-dark mb-4">Daftar Layanan & Harga</h2>
+                <div class="w-24 h-1 bg-brand mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Harga transparan untuk setiap perawatan. Nikmati pelayanan maksimal dari terapis berpengalaman kami.</p>
+            </div>
+
+            <!-- Grid Layout for Menus -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- WAXING -->
+                <div class="bg-brand-light rounded-2xl p-8 shadow-sm border border-brand-accent/50 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-6 pb-4 border-b border-brand-accent">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-brand-dark">Waxing</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-end justify-between"><span class="font-medium">Full body (exc. face)</span><span class="menu-dots"></span><span class="font-semibold text-brand">350.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Full legs</span><span class="menu-dots"></span><span class="font-semibold text-brand">70.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Half legs</span><span class="menu-dots"></span><span class="font-semibold text-brand">50.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Brazillian / bikini</span><span class="menu-dots"></span><span class="font-semibold text-brand">75.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Full Arm</span><span class="menu-dots"></span><span class="font-semibold text-brand">65.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Half Arm</span><span class="menu-dots"></span><span class="font-semibold text-brand">55.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium text-sm">Underarm + wax</span><span class="menu-dots"></span><span class="font-semibold text-brand">40.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium text-sm">Underarm + threading</span><span class="menu-dots"></span><span class="font-semibold text-brand">50.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Hidung</span><span class="menu-dots"></span><span class="font-semibold text-brand">30.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Full Face</span><span class="menu-dots"></span><span class="font-semibold text-brand">125.000</span></li>
+                    </ul>
+                </div>
+
+                <!-- THREADING -->
+                <div class="bg-brand-light rounded-2xl p-8 shadow-sm border border-brand-accent/50 hover:shadow-md transition relative">
+                    <!-- Expert Badge -->
+                    <div class="absolute -top-4 right-6 bg-brand text-white text-xs font-bold px-3 py-1 rounded-full shadow">EXPERT</div>
+                    
+                    <div class="flex items-center gap-3 mb-6 pb-4 border-b border-brand-accent">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-brand-dark">Threading</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-end justify-between"><span class="font-medium">Full Face</span><span class="menu-dots"></span><span class="font-semibold text-brand">100.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Eyebrows & upperlips</span><span class="menu-dots"></span><span class="font-semibold text-brand">65.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Eyebrows</span><span class="menu-dots"></span><span class="font-semibold text-brand">50.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Upperlips</span><span class="menu-dots"></span><span class="font-semibold text-brand">30.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Chin</span><span class="menu-dots"></span><span class="font-semibold text-brand">30.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Perut</span><span class="menu-dots"></span><span class="font-semibold text-brand">55.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Jari Jari tangan</span><span class="menu-dots"></span><span class="font-semibold text-brand">35.000</span></li>
+                        <li class="flex items-end justify-between"><span class="font-medium">Jari-jari kaki</span><span class="menu-dots"></span><span class="font-semibold text-brand">35.000</span></li>
+                    </ul>
+                </div>
+
+                <!-- BLEACHING & OTHERS -->
+                <div class="flex flex-col gap-6">
+                    <!-- BLEACHING -->
+                    <div class="bg-brand-light rounded-2xl p-8 shadow-sm border border-brand-accent/50 hover:shadow-md transition flex-grow">
+                        <div class="flex items-center gap-3 mb-6 pb-4 border-b border-brand-accent">
+                            <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand shadow-sm">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                                </svg>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-brand-dark">Bleaching</h3>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="flex items-end justify-between"><span class="font-medium">Full body</span><span class="menu-dots"></span><span class="font-semibold text-brand">400.000</span></li>
+                            <li class="flex items-end justify-between"><span class="font-medium">Body</span><span class="menu-dots"></span><span class="font-semibold text-brand">350.000</span></li>
+                            <li class="flex items-end justify-between"><span class="font-medium">Legs</span><span class="menu-dots"></span><span class="font-semibold text-brand">110.000</span></li>
+                            <li class="flex items-end justify-between"><span class="font-medium">Half Legs</span><span class="menu-dots"></span><span class="font-semibold text-brand">85.000</span></li>
+                            <li class="flex items-end justify-between"><span class="font-medium">Arms</span><span class="menu-dots"></span><span class="font-semibold text-brand">85.000</span></li>
+                            <li class="flex items-end justify-between"><span class="font-medium">Neck</span><span class="menu-dots"></span><span class="font-semibold text-brand">60.000</span></li>
+                            <li class="flex items-end justify-between"><span class="font-medium">Underarm</span><span class="menu-dots"></span><span class="font-semibold text-brand">55.000</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- OTHER SERVICES -->
+                    <div class="bg-brand-light rounded-2xl p-6 shadow-sm border border-brand-accent/50 hover:shadow-md transition">
+                        <ul class="space-y-3">
+                            <li class="flex items-end justify-between"><span class="font-serif font-bold text-lg text-brand-dark uppercase">Service</span><span class="menu-dots"></span><span class="font-semibold text-brand">5.000</span></li>
+                            <li class="flex items-end justify-between"><span class="font-serif font-bold text-lg text-brand-dark uppercase">Tisu Basah</span><span class="menu-dots"></span><span class="font-semibold text-brand">5.000</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-8 text-center text-sm text-gray-500 italic">
+                *Harga dalam Rupiah (Rp). Harga dapat berubah sewaktu-waktu.
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="lokasi" class="bg-brand-dark text-brand-light py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-white mb-4">Lokasi Studio Kami</h2>
+                <div class="w-24 h-1 bg-brand mx-auto rounded-full"></div>
+                <p class="mt-4 text-brand-accent max-w-2xl mx-auto">Kunjungi studio kami untuk pengalaman perawatan terbaik di tempat yang nyaman dan higienis.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Image Location -->
+                <div class="relative group rounded-[2rem] overflow-hidden shadow-2xl border-4 border-brand-accent/20">
+                    <!-- Catatan: Untuk produksi, ubah atribut src di bawah ini menjadi file Anda: "WhatsApp Image 2026-08-28 at 23.17.37.jpg" -->
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200" alt="Lokasi Gulagula Wax Bintaro di atas FamilyMart" class="w-full h-[450px] object-cover group-hover:scale-105 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-8">
+                        <span class="bg-brand text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3 inline-block">Official Studio</span>
+                        <p class="text-white font-serif font-bold text-2xl mb-1">Gulagula Wax Bintaro</p>
+                        <p class="text-brand-accent text-sm flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                            Gedung FamilyMart Lantai 2
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Info Location & Contact -->
+                <div class="space-y-8 lg:pl-6">
+                    
+                    <!-- Address -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full bg-brand/20 flex items-center justify-center flex-shrink-0 mt-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="font-serif font-bold text-xl mb-2 text-white">Alamat Lengkap</h4>
+                            <p class="text-brand-accent leading-relaxed">
+                                Jalan Maleo Raya Blok JE 5 No. 30<br>
+                                Gedung FamilyMart Lantai 2<br>
+                                Bintaro Sektor 9, Tangerang Selatan
+                            </p>
+                            <a href="https://maps.app.goo.gl/uCJGQySDQu9AtG4LA" target="_blank" class="inline-flex items-center gap-2 mt-5 px-8 py-3 bg-brand text-white rounded-full font-semibold shadow-[0_4px_15px_rgba(140,90,50,0.4)] hover:bg-brand-dark transition duration-300 transform hover:-translate-y-1">
+                                Menuju Lokasi
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp / Phone -->
+                    <div class="flex items-start gap-4 p-6 rounded-2xl bg-white/5 border border-white/10 relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-[#25D366] opacity-0 group-hover:opacity-10 transition duration-500"></div>
+                        <div class="w-12 h-12 rounded-full bg-[#25D366]/20 flex items-center justify-center flex-shrink-0 mt-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#25D366]" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.52-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+                            </svg>
+                        </div>
+                        <div class="relative z-10">
+                            <h4 class="font-serif font-bold text-xl mb-1 text-white">Reservasi / WhatsApp</h4>
+                            <p class="text-brand-accent text-sm mb-3">Klik nomor di bawah untuk terhubung dengan admin kami:</p>
+                            <a href="https://wa.me/628158816106?text=Halo,%20saya%20dari%20Website,%20ingin%20tanya%20dan%20reservasi%20" target="_blank" class="text-2xl md:text-3xl font-bold text-white hover:text-[#25D366] transition inline-block">
+                                0815-8816-106
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Open Hours & Social -->
+                    <div class="grid grid-cols-2 gap-4 pt-6 border-t border-white/10">
+                        <div>
+                            <p class="text-sm text-brand-accent/70 mb-1 uppercase tracking-wider font-semibold">Jam Operasional</p>
+                            <p class="font-medium text-white text-lg flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                Buka Setiap Hari
+                            </p>
+                        </div>
+                        <div>
+                            <p class="text-sm text-brand-accent/70 mb-1 uppercase tracking-wider font-semibold">Instagram</p>
+                            <a href="#" class="font-medium text-white hover:text-brand transition text-lg flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                                @gulagulawax.bintaro
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="border-t border-white/10 mt-16 pt-8 text-center text-sm text-brand-accent flex flex-col items-center">
+                <div class="flex items-center gap-1 sm:gap-2 mb-4 opacity-70">
+                    <span class="font-serif font-bold text-2xl text-white uppercase tracking-wider">GULAGULA</span>
+                    <span class="font-serif italic text-xl text-brand mt-1">wax bintaro</span>
+                </div>
+                <p>&copy; 2026 Gulagula Wax Bintaro. All rights reserved.</p>
+                <p class="mt-2 text-xs">Cantik Alami, Percaya Diri Sepanjang Hari.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/628158816106?text=Halo,%20saya%20dari%20Website,%20ingin%20tanya%20dan%20reservasi%20" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 z-50 flex items-center justify-center group">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.52-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+        <span class="absolute right-14 bg-white text-gray-800 text-sm font-semibold px-3 py-1 rounded shadow-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
+            Booking via WA
+        </span>
+    </a>
+
+</body>
+</html>
